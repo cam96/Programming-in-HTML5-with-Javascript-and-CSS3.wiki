@@ -8,4 +8,4 @@ Errata and Practice Exercise Solutions: https://www.microsoftpressstore.com/stor
 
 **Downloads**
 
-Visual Studio 2015 for Web: https://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-web
+Visual Studio 2015: https://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-web
