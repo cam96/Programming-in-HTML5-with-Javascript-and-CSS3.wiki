@@ -7,4 +7,5 @@ Book can be found here: https://github.com/cam96/Programming-in-HTML5-with-Javas
 Errata and Practice Exercise Solutions: https://www.microsoftpressstore.com/store/training-guide-programming-in-html5-with-javascript-9780735674387
 
 **Downloads**
+
 Visual Studio 2015 for Web: https://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-web
