@@ -104,13 +104,27 @@ Exam Material Scope
   </tr>
   <tr>
     <td>
-      
+      Implement Program Flow
     </td>
     <td>
-      
+      Implement program flow.
     </td>
     <td>
-      
+      Iterate across collections and array items; manage program decisions by using switch statements, if/then, and operators; evaluate expressions
+    </td>
+    <td>
+      Chapter 3 and 6
+    </td>
+  </tr>
+  <tr>
+    <td>
+      Implement Program Flow
+    </td>
+    <td>
+      Raise and handle an event
+    </td>
+    <td>
+      Handle common events exposed by DOM (OnBlur, OnFocus, OnClick); declare and handle bubbled events; handle an event by using an anonymous function
     </td>
     <td>
       
@@ -118,13 +132,13 @@ Exam Material Scope
   </tr>
   <tr>
     <td>
-      
+      Implement Program Flow
     </td>
     <td>
-      
+      Implement exception handling
     </td>
     <td>
-      
+      Set and respond to error codes; throw an exception; request for null checks; implement try-catch-finally blocks
     </td>
     <td>
       
@@ -132,7 +146,7 @@ Exam Material Scope
   </tr>
   <tr>
     <td>
-      
+      Implement Program Flow
     </td>
     <td>
       
