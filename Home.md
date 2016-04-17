@@ -1,3 +1,6 @@
 Welcome to the Programming-in-HTML5-with-Javascript-and-CSS3 wiki!
 
 Microsoft Exam Page: https://www.microsoft.com/en-us/learning/exam-70-480.aspx
+
+Book can be found here: https://github.com/cam96/Programming-in-HTML5-with-Javascript-and-CSS3/tree/master/Book
+
